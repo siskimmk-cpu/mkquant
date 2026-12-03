@@ -128,7 +128,7 @@ a:focus-visible{outline:2px solid var(--down);border-radius:6px}
       +'<div><p class="lbl">Trades<em>거래</em></p><b>'+d.n+'</b></div><div><p class="lbl">Avg / Trade<em>거래당</em></p><b class="'+C(d.avg_ret)+'">'+P(d.avg_ret)+'</b></div></section></div>';
     h+='<div class="grid tiles"><section class="card tile"><p class="lbl">Win Rate<em>승률</em></p><b>'+PC(d.win)+'</b><small>'+d.n+' trades</small></section>'
       +'<section class="card tile"><p class="lbl">Max Drawdown<em>최대 낙폭</em></p><b class="'+(d.mdd<0?"down":"flat")+'">'+P(d.mdd)+'</b><small>'+(d.mdd_at?"Trough "+D(d.mdd_at):"No drawdown")+'</small></section>'
-      +'<section class="card tile"><p class="lbl">Bots<em>운용 봇</em></p><b>'+(d.bots||[]).length+'</b><small>MQ-S · MQ-D · MQ-B</small></section>'
+      +'<section class="card tile"><p class="lbl">Bots<em>운용 봇</em></p><b>'+(d.bots||[]).length+'</b><small>MQ-D · MQ-B</small></section>'
       +'<section class="card tile"><p class="lbl">Slippage<em>체결 차이</em></p><b>'+P(d.slip)+'</b><small>'+d.nslip+' fills</small></section></div>';
     var f=d.fc;
     if(f&&f.rows){h+='<section class="card" style="margin-bottom:12px"><h2>Forecast<span>예상 수익</span></h2><p class="fcnote">'+(f.reg==="bull"?"Bull regime · 상승장":"Bear regime · 하락장")+' · 검증 결과와 실전 성적을 섞어 계산 (실전 매도 '+f.n+'회 — 쌓일수록 실전 비중이 커져요)</p><div class="grid fc">'
